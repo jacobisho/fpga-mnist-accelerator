@@ -1,0 +1,13 @@
+.cache/
+sim/build/
+work/
+bench/model.h
+bench/cpu_ref
+bench/cpu_ref_O0
+__pycache__/
+.venv/
+# Quartus
+db/
+incremental_db/
+output_files/
+*.qws

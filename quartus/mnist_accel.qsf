@@ -1,0 +1,12 @@
+# Quartus Prime Lite project for the DE10-Standard (Cyclone V SX 5CSXFC6D6F31C6)
+set_global_assignment -name FAMILY "Cyclone V"
+set_global_assignment -name DEVICE 5CSXFC6D6F31C6
+set_global_assignment -name TOP_LEVEL_ENTITY de10_top
+set_global_assignment -name VHDL_INPUT_VERSION VHDL_2008
+set_global_assignment -name VHDL_FILE ../rtl/mlp_weights_pkg.vhd
+set_global_assignment -name VHDL_FILE ../rtl/test_images_pkg.vhd
+set_global_assignment -name VHDL_FILE ../rtl/mlp_accel.vhd
+set_global_assignment -name VHDL_FILE ../rtl/de10_top.vhd
+set_global_assignment -name SDC_FILE mnist_accel.sdc
+# TODO: paste the DE10-Standard pin assignments for CLOCK_50, KEY, SW, LEDR, HEX0-HEX5
+# from Terasic System Builder or the DE10-Standard user manual (same as the taillight project).
