@@ -1,0 +1,12 @@
+data/
+sim_build/
+tb/vectors.txt
+cpu/model.h
+cpu/baseline
+__pycache__/
+
+# Quartus
+db/
+incremental_db/
+output_files/
+*.qws
